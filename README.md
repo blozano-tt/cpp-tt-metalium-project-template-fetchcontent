@@ -1,13 +1,12 @@
 # TT-Metalium C++ Project Template
 
-A comprehensive template for kickstarting TT-Metalium C++ projects using CMake. This template demonstrates how to consume TT-Metalium using CMake's `find_package` and provides a working example of compute kernel development.
+A comprehensive template for kickstarting TT-Metalium C++ projects using CMake. This template demonstrates how to consume TT-Metalium using CMake's `FetchContent` and provides a working example of compute kernel development.
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
 - CMake 3.22 or higher
-- TT-Metalium installed and available in your system
 - Compatible compiler (Clang 17+ recommended)
 
 ### Building the Template
